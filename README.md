@@ -36,7 +36,7 @@ The project examines the gap between rapid business growth and sustainable profi
 ## Project Deliverable
 The repository contains the final case study presentation submitted for ChanakyaNeeti 2027.
 
-**File:** `ChanakyaNeeti_NimbleBasket_Case_Study.pdf`
+**File:** `ChanakyaNeeti_ThinkTankers_Round(2).pdf`
 
 ---
 
