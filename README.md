@@ -8,7 +8,7 @@ A strategic business case study developed for **ChanakyaNeeti 2027**, focusing o
 The project examines the gap between rapid business growth and sustainable profitability and proposes a structured 12-month transformation strategy.
 
 ## Team Details
-**Team Name:** Yield Curve Crew
+**Team Name:** Think Tankers
 
 **Team Members:**
 - Ashwini Mane
